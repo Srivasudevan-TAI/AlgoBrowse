@@ -1,0 +1,16 @@
+# Local environment variables (Contains your private keys!)
+.env
+
+# Python virtual environment folders
+venv/
+.venv/
+env/
+
+# Python caching folders
+__pycache__/
+*.pyc
+
+# Local operating system / IDE artifacts
+.DS_Store
+.cursor/
+.vscode/
